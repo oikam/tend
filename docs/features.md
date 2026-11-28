@@ -1,6 +1,6 @@
 # Tend — feature definition, V1
 
-**Status:** draft 6, for Albert to validate · **Date:** 2026-11-26 · synced with the design canvas (version 124)
+**Status:** draft 6, for Albert to validate · **Date:** 2026-11-26 · synced with the design canvas (version 124); decisions of 28 November not drawn yet
 **Inputs:** Orvys `product-spec.md`, `bsport-inventory.md` (walk of TUBA's live back office, 20 Nov 2026), `admin-ux-analysis.md` (jobs J1–J8).
 
 This is the only planning document for now. Order of work: **features (this file) → designs → validation → development.** Nothing is built before its design is validated.
@@ -139,6 +139,33 @@ Each one changes scope or design. Recommendation given where there is a basis fo
 | D18 | Do members keep an account balance (prepaid money, partial cash payments, refunds kept as credit)? | **Decided 26 Nov 2026: yes** (S21). Fed by refunds, part payments and desk top-ups. It cannot be paid back out and does not expire. |
 | D19 | Health documents: which roles may open restricted documents, and what happens when one expires (warning only, or booking blocked)? | **Decided 26 Nov 2026:** owner, manager and front desk can open them; teachers cannot. Expiry: still assumed warning only. |
 | D20 | Can staff notes in the inbox carry attachments too, or only replies to members? | Unknown. |
+
+---
+
+## 4b. Decisions of 28 November 2026
+
+Taken after an analysis of the studio's customer-service mailbox for 2026 (152 threads sampled out of roughly 470; most read only in their opening lines) and a reading of BSport's help pages on penalties.
+
+**Principle for customization.** A studio sets rules and amounts: numbers, deadlines, fees, on/off switches and the wording of emails. How things work and how screens look is the same for every studio. No custom fields, statuses or screens.
+
+| Topic | Decision |
+|---|---|
+| Late cancels and no-shows | Same model as BSport, set on each unlimited subscription: a number of late cancellations within a number of days, and separately a number of no-shows within a number of days; each with a penalty that is either a fee or blocking the subscription for a number of days. Passes and subscriptions with credits lose the credit. This replaces the per-period count recorded on 26 November. Source: BSport help center, "Activate the penalty system on passes with unlimited credits" and "Penalties on no-show" (intercom.help/bsport-helpcenter, read 28 Nov 2026). |
+| No-show grace | After the roll call, a member marked absent gets an email and has a studio-set number of hours to object before the no-show is final and the penalty applies. |
+| Notice to cancel a subscription | A setting on each subscription. TUBA's value: 30 days. |
+| Member self-serve | Members can move a booking, pause a subscription and cancel a subscription themselves. Each is a switch in the back office that the studio can turn off. Before confirming, the member sees exactly what will happen (last payment date with the notice applied, bookings cancelled, pause days left). This moves "member self-serve pause and cancel" out of section 3. |
+| Gift cards | In V1, as balance: sold as an amount with a code; the receiver enters the code and the money lands on her balance. Buying a specific pass for someone else waits. This moves gift cards out of section 3. |
+| Friend when the member cancels | The member chooses: cancel herself only, herself and the friend, or the friend only. This replaces "the friend is cancelled too" and means a friend can attend without the member. |
+| Member app (D1) | A native branded app in the App Store and Google Play at the switch, as members have today. This reverses "web first" in section 2 and adds store approval and a second build to the plan. |
+| Reduced plans | A "needs approval" switch on a subscription: the member uploads a proof when buying, staff approve it, the proof is kept as a restricted document with an end date. |
+| Second subscription | Warn a member who already has a subscription and tries to buy another, and offer to change plan. |
+| Personal price | Staff can set a different recurring price on one member's subscription, with a reason. |
+| Chosen start date | A subscription can be bought now and start on a later date. |
+| Goodwill credit | Staff can add money to a member's balance without a payment, with a reason. |
+
+Answered by the mailbox: D7 languages are English and French; D11 the shared studio address is a Google Workspace mailbox. Still open from it: forwarding that whole mailbox would bring supplier invoices and newsletters into the inbox, so P4b needs a filter or a dedicated address.
+
+Not drawn yet: any of the above.
 
 ---
 

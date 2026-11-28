@@ -1,6 +1,6 @@
 # Tend — feature definition, V1
 
-**Status:** draft 6, for Albert to validate · **Date:** 2026-11-26 · synced with the design canvas (version 124); decisions of 28 November not drawn yet
+**Status:** draft 6, for Albert to validate · **Date:** 2026-11-26 · synced with the design canvas (version 126)
 **Inputs:** Orvys `product-spec.md`, `bsport-inventory.md` (walk of TUBA's live back office, 20 Nov 2026), `admin-ux-analysis.md` (jobs J1–J8).
 
 This is the only planning document for now. Order of work: **features (this file) → designs → validation → development.** Nothing is built before its design is validated.
@@ -165,7 +165,7 @@ Taken after an analysis of the studio's customer-service mailbox for 2026 (152 t
 
 Answered by the mailbox: D7 languages are English and French; D11 the shared studio address is a Google Workspace mailbox. Still open from it: forwarding that whole mailbox would bring supplier invoices and newsletters into the inbox, so P4b needs a filter or a dedicated address.
 
-Not drawn yet: any of the above.
+Drawn on the canvas (version 126): penalties per unlimited subscription, the no-show delay, notice to cancel, the self-serve switches, "needs approval", chosen start date, personal price, goodwill credit, gift cards (selling one, and the list with member balances under Money), and the three-way choice when cancelling a booking with a friend. Not drawn yet: the member app, including self-serve pause, cancel and move, redeeming a gift card, the proof upload, and the second-subscription warning.
 
 ---
 

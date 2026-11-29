@@ -1,6 +1,6 @@
 # Tend — feature definition, V1
 
-**Status:** draft 6, for Albert to validate · **Date:** 2026-11-26 · synced with the design canvas (version 126)
+**Status:** draft 6, for Albert to validate · **Date:** 2026-11-26 · synced with the design canvas (version 128)
 **Inputs:** Orvys `product-spec.md`, `bsport-inventory.md` (walk of TUBA's live back office, 20 Nov 2026), `admin-ux-analysis.md` (jobs J1–J8).
 
 This is the only planning document for now. Order of work: **features (this file) → designs → validation → development.** Nothing is built before its design is validated.
@@ -165,7 +165,11 @@ Taken after an analysis of the studio's customer-service mailbox for 2026 (152 t
 
 Answered by the mailbox: D7 languages are English and French; D11 the shared studio address is a Google Workspace mailbox. Still open from it: forwarding that whole mailbox would bring supplier invoices and newsletters into the inbox, so P4b needs a filter or a dedicated address.
 
-Drawn on the canvas (version 126): penalties per unlimited subscription, the no-show delay, notice to cancel, the self-serve switches, "needs approval", chosen start date, personal price, goodwill credit, gift cards (selling one, and the list with member balances under Money), and the three-way choice when cancelling a booking with a friend. Not drawn yet: the member app, including self-serve pause, cancel and move, redeeming a gift card, the proof upload, and the second-subscription warning.
+Drawn on the canvas (version 126): penalties per unlimited subscription, the no-show delay, notice to cancel, the self-serve switches, "needs approval", chosen start date, personal price, goodwill credit, gift cards (selling one, and the list with member balances under Money), and the three-way choice when cancelling a booking with a friend. The member app is drawn too (canvas version 128, row 8, 18 phone screens): classes, a class and booking it, bring a friend, my bookings, move, cancel (late, with a friend), account, my classes, pause, cancel a subscription, use a gift card, create an account, passes and subscriptions, the second-subscription warning, the proof for a reduced plan, pay, shop, my order.
+
+**Classes done (Albert, 29 Nov 2026).** A member must see easily how many classes she has done: the number leads the Account screen with progress to the next milestone, is repeated on My bookings, and opens "My classes" (total, this month, this year, weekly average, most frequent class and teacher, and the list). Only classes she attended count.
+
+Rules written into the app screens: a member is told the cost before a late cancel, with her count; Move is unavailable once free cancellation has ended; when one spot is left a friend goes on the waitlist; pausing and cancelling show the result before confirming (next or last payment date, bookings cancelled, pause allowance left); cancelling offers pause or a smaller plan first; a reduced plan charges nothing until the studio approves the proof; the balance is offered at payment and can be unticked.
 
 ---
 

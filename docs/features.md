@@ -200,3 +200,7 @@ Batch 1 canvas: https://claude.ai/artifact/D3uGzGLt9KQJD98PM9vMvh
 | 4. Month end | Money (S10), payroll (S11), reports (S12), staff (S13), settings (S14), teacher view (S15) | Used weekly or monthly. **Money, reports, payroll, staff and three settings pages drawn 26 Nov 2026.** All drawn 26 Nov 2026. |
 
 Development starts on a batch only once its designs are validated.
+
+## 7. Agent layer (proposal, 1 December 2026)
+
+A second version of the back office where an agent does the work and staff approve. It is layered on top of everything above and changes none of it. See [`ai-native.md`](ai-native.md) and row 9 of the canvas. Not validated yet.

@@ -1,8 +1,52 @@
 # Agent layer: AI-native on top of the baseline
 
-**Status:** proposal, for Albert to validate · **Date:** 2026-12-01
+**Status:** two options kept open, no choice made · **Date:** 2026-12-02 (first version 2026-12-01)
 **Baseline:** `docs/features.md` and rows 1 to 8 of the design canvas. Nothing there is changed by this document.
-**Canvas:** row 9, https://claude.ai/artifact/D3uGzGLt9KQJD98PM9vMvh (version 133)
+**Canvas:** row 10 (option B, current) and row 9 (first attempt, replaced), https://claude.ai/artifact/D3uGzGLt9KQJD98PM9vMvh (version 133)
+
+## 0. Two options, kept live (2 December 2026)
+
+Albert judged the first agent layer (row 9, sections 3 onward below) clunky. Both options stay drawn until he chooses.
+
+| | Option A: AI bolted in | Option B: AI native |
+|---|---|---|
+| Canvas | Rows 1 to 8 | Row 10 |
+| Who does the work | Staff, on classic screens | Tend, which brings staff what needs a person |
+| Where the AI is | An assistant inside the inbox and the email designer | One input on Today and a side panel on every page |
+| Extra screens | None | Today, the side panel, one instructions page |
+| Shared | Same sidebar, same pages, same studio settings | Same |
+
+### Why row 9 was clunky
+
+- **Sized for the wrong volume.** TUBA gets about 40 to 60 customer requests a month, about two a day (`email-scope-analysis`, 28 November). Row 9 had a queue with tabs and filters, plus four pages (approvals, autonomy, rulebook, activity).
+- **Rules shown as code.** Rule ids (P-1, C-3) and when / then / unless blocks. TUBA's real rules are judgment: 17 of 19 requests for more time were granted "exceptionally, as it is the first time".
+- **A second product beside the first.** Its own sidebar and pages, so staff had to choose where to work.
+
+### What option B takes from other products
+
+Sources are listed in [`ai-native-ux-research.md`](ai-native-ux-research.md) (official help pages of ChatGPT, Claude, Grok, Lovable, Intercom Fin, Shopify Sidekick, Linear, opened 2 December 2026).
+
+| Pattern | Seen in | In option B |
+|---|---|---|
+| One input, no mode to choose | Claude, ChatGPT, Sidekick | One box on Today; the same box in a side panel on every page |
+| The AI lives inside the workbench and knows the page | Sidekick, Fin, Linear | Ask from the member page (10.3) |
+| The result is the real object, changes highlighted | Sidekick, Claude artifacts | The pack or subscription with new values in purple |
+| Approval inline, two or three choices | Claude, ChatGPT, Grok | Send, Change, and a "more" menu on the item itself |
+| Progress folded to one line | ChatGPT, Lovable, Fin | "Checked 3 things" |
+| Change by telling it, or edit directly | Fin, Claude, Lovable | 10.2 |
+| Gate by what cannot be undone | Lovable, Claude | Refunds, health, complaints, access, refusals always come to a person |
+| Rules as plain sentences | Fin, Sidekick, Linear | One instructions page (10.5), replaces the rulebook and autonomy pages |
+| No separate log page | (inference from the six products) | "Done for you today" on Today, with undo |
+
+### Boards in row 10
+
+10.1 Today · 10.2 changing a proposal · 10.3 asking from the member page (desk and phone) · 10.4 done for you, with undo · 10.5 instructions in plain sentences · 10.6 the owner's phone · 10.7 sidebar (baseline plus Today).
+
+Not drawn yet in option B: the pause with a doctor's note, teacher pay review, a teacher ill, a question about the studio answered with a chart, and what staff see when Tend is paused.
+
+---
+
+The sections below describe the first attempt (row 9). The jobs table in section 2 and the risks in section 6 still apply to option B.
 
 ## 1. Definition
 
